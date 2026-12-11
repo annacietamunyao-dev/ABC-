@@ -1,0 +1,65 @@
+body{
+    background-color: rgb(87, 87, 228);
+}
+h1{
+    background-color: rgb(238, 238, 247);
+}
+.navbar{
+    background-color:rgb(235, 235, 243);;
+}
+.nav-list{
+    list-style: none;
+    display: flex;
+    color: black;
+}
+.nav-list li{
+    padding:20px;
+    margin: 10px;
+    cursor: pointer;
+            
+}
+.nav-list li a:hover{
+    text-decoration: underline;
+    color: black;
+
+}
+
+
+.service-table {
+    width: 100%;
+    margin: 30px auto;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    border: 3px ;
+}
+
+
+.service-table th {
+    background-color: rgb(201, 74, 163);
+    color: white;
+    padding: 18px 10px;
+    border: 2px ;
+    font-size: 15px;
+}
+.service-table td {
+    padding: 20px 10px;
+    border: 2px ;
+    font-size: 15px;
+    color: #333;
+}
+.service-table tr {
+    background-color: #fce4f3;
+}
+
+#form{
+    background-color: rgb(87, 87, 228);;
+    color: black;
+    justify-content: flex-end;
+}
+
+.footer{
+    background-color:rgb(238, 236, 240);
+    color:black;
+}
+ 
